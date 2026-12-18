@@ -2,6 +2,9 @@
 
 CropXGB is a local crop recommendation dashboard for Indian districts. It ranks crops using historical district production and presents a top recommendation with up to two alternatives.
 
+## P.S. 
+It only works locally
+
 ## How recommendations work
 
 Select an Indian state and district, then choose **Recommend Crops**. The ranking uses total recorded production across seasons in 2010–2014. It uses the bundled district dataset and does not run an XGBoost model.
